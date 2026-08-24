@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.container {
+    width: 400px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.container > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.password-box {
+    display: flex;
+    gap: 8px;
+}
+
+.password-box input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.password-box input:focus {
+    border-color: #667eea;
+}
+
+.password-box button {
+    padding: 0 15px;
+    border: none;
+    border-radius: 8px;
+    background: #667eea;
+    color: white;
+    cursor: pointer;
+}
+
+.password-box button:hover {
+    background: #5568d8;
+}
+
+.strength {
+    height: 8px;
+    background: #ddd;
+    border-radius: 10px;
+    margin: 20px 0 10px;
+    overflow: hidden;
+}
+
+#strengthBar {
+    height: 100%;
+    width: 0%;
+    background: #ddd;
+    transition: 0.3s;
+}
+
+#strengthText {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.checks p {
+    margin: 8px 0;
+    color: #555;
+}
+
+.suggestion {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f3f4ff;
+    border-radius: 10px;
+}
+
+.suggestion h3 {
+    color: #667eea;
+    margin-bottom: 8px;
+}
+
+.suggestion p {
+    color: #555;
+    font-size: 14px;
+}

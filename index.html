@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Password Strength Analyzer</h1>
+        <p>Check how strong your password is.</p>
+
+       <div class="password-box">
+    <input type="password" id="password" placeholder="Enter your password">
+    <button onclick="togglePassword()">Show</button>
+</div>
+
+<button class="check-btn" onclick="checkPassword()">
+    Check Password Strength
+</button>
+        <div class="strength">
+            <div id="strengthBar"></div>
+        </div>
+
+        <h3 id="strengthText">Password Strength: </h3>
+        <p id="score">Score: 0 / 6</p>
+
+        <div class="checks">
+    <p id="length">❌ At least 8 characters</p>
+    <p id="length12">❌ At least 12 characters</p>
+    <p id="uppercase">❌ Contains uppercase letter</p>
+    <p id="lowercase">❌ Contains lowercase letter</p>
+    <p id="number">❌ Contains a number</p>
+    <p id="special">❌ Contains special character</p>
+</div>
+        <div class="suggestion">
+            <h3>💡 Strong Password Suggestion</h3>
+            <p id="suggestion">Enter a password to get a suggestion.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
